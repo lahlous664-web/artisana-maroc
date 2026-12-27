@@ -50,7 +50,7 @@ class DatabaseSeeder extends Seeder
         $artisans = [
 
             // Client (demo)
-            ['role' => 'client', 'full_name' => 'Bouchra Mallouk', 'email' => 'bouchra.mallouk@example.com',
+            ['role' => 'client', 'full_name' => 'Bouchra', 'email' => 'bouchra@example.com',
              'phone' => '+212 6 12 34 56 78', 'city' => 'Nador',
              'bio' => "Passionnée d'artisanat marocain et de belles matières.",
              'avatar_url' => 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70',
