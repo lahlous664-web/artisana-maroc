@@ -110,7 +110,7 @@ L'application sera accessible sur `http://localhost:8000`.
 
 | Rôle | Email | Mot de passe |
 |------|-------|--------------|
-| Client | bouchra.mallouk@example.com | demo1234 |
+| Client | bouchra@example.com | demo1234 |
 | Vendeur | youssef.atelier@example.com | demo1234 |
 | Vendeur | fatima.poterie@example.com | demo1234 |
 | Vendeur | hassan.tapis@example.com | demo1234 |
@@ -223,8 +223,8 @@ Ce projet est sous licence [MIT](LICENSE).
 
 ## 📞 Contact
 
-- **Auteur :** Bouchra Mallouk
-- **Email :** bouchra.mallouk@example.com
+- **Auteur :** Bouchra
+- **Email :** bouchra@example.com
 - **Projet :** Artisana Maroc — L'Art du Fait Main
 
 ---
